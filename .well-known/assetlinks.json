@@ -3,6 +3,9 @@
   "target": {
     "namespace": "android_app",
     "package_name": "de.mordgrund.app",
-    "sha256_cert_fingerprints": ["2C:7E:51:B9:02:06:63:A8:93:70:47:2C:65:71:00:A1:0C:44:D1:EA:16:3F:13:E4:C2:83:9F:DD:61:CF:60:55"]
+    "sha256_cert_fingerprints": [
+      "2C:7E:51:B9:02:06:63:A8:93:70:47:2C:65:71:00:A1:0C:44:D1:EA:16:3F:13:E4:C2:83:9F:DD:61:CF:60:55",
+      "7C:CD:B2:E1:F3:55:4D:9C:6C:4B:45:F9:98:82:E8:BA:C6:33:29:C3:76:62:E5:F7:B9:41:84:6E:76:26:80:32"
+    ]
   }
 }]
